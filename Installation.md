@@ -19,5 +19,10 @@ Make sure to type "exit" instead of closing the shell-window, as the latter woul
 For running in the background, i'll probably create an init.d script, as proposed here: http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/
 
 Development is under way:
-
-`git clone https://github.com/thirschbuechler/ubuntu-recentquicklists.git --branch autorun-dev --single-branch`
+To contribute, after having cloned the master via
+* `git clone https://github.com/thirschbuechler/ubuntu-recentquicklists.git`
+* `cd ubuntu-recentquicklists`
+* `git branch -r`
+* `checkout autorun-dev`
+now, the autorun-branch should have overwritten the files in this directory.
+For verification, check whether README.md has further information about how to set up the Autorun (not the web link)
