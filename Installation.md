@@ -1,7 +1,7 @@
 Required: python3
 
 #Installation
-
+For now, the script has to be executed manually:
 * open a Terminal (or crtl+alt+t)
 * `cd ~/`
 * `git clone https://github.com/thirschbuechler/ubuntu-recentquicklists.git`
