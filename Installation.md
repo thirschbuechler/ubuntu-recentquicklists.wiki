@@ -10,6 +10,7 @@ Required: python3
 * `exit`
 
 
+
 After having cloned from git once, you don't have to do it every time, unless you want to update the script to its newest version. Be aware however, that this will erase any changes you've put in the script yourself.
 (It is crucial to call the script via "python3 script.py", not "python script.py" since it won't work if you don't.)
 
@@ -23,6 +24,6 @@ To contribute/see for yourself:
 * `git clone https://github.com/thirschbuechler/ubuntu-recentquicklists.git`
 * `cd ubuntu-recentquicklists`
 * `git branch -r`
-* `checkout autorun-dev`
+* `checkout autorun-dev`    
 now, the autorun-branch should have overwritten the files in this directory.
 For verification, check whether README.md has further information about how to set up the Autorun (not the web link)
