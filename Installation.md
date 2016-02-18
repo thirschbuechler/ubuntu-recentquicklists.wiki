@@ -16,10 +16,10 @@ After having cloned from git once, you don't have to do it every time, unless yo
 Make sure to type "exit" instead of closing the shell-window, as the latter would kill the script (more info: http://unix.stackexchange.com/questions/134924/i-am-using-why-isnt-the-process-running-in-the-background)
 
 #Autorun
-For running in the background, i'll probably create an init.d script, as proposed here: http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/
+For running in the background and autorunning on system startup, an init.d-script based on http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/
+is under development.
 
-Development is under way:
-To contribute, after having cloned the master via
+To contribute/see for yourself:
 * `git clone https://github.com/thirschbuechler/ubuntu-recentquicklists.git`
 * `cd ubuntu-recentquicklists`
 * `git branch -r`
