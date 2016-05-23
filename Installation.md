@@ -18,13 +18,5 @@ Make sure to type "exit" instead of closing the shell-window, as the latter woul
 #Link
 You either could put the script (py-file) directly on your desktop or make a link, for execution via doubleclicking and "run in terminal" (runs as long the popped up terminal isn't killed) or "run in background" (as long as you don't logout/restart). For that, rightclick on the py-file and goto permissions - enable executing as program
 #Autorun
-For running in the background and autorunning on system startup, an init.d-script based on http://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/
-is under development.
-
-To contribute/see for yourself:
-* `git clone https://github.com/thirschbuechler/ubuntu-recentquicklists.git`
-* `cd ubuntu-recentquicklists`
-* `git branch -r`
-* `checkout autorun-dev`    
-now, the autorun-branch should have overwritten the files in this directory.
-For verification, check whether README.md has further information about how to set up the Autorun (not the web link)
+Just add the script to ubuntu's "Startup Applications" in the unity launcher.
+(Technical Note: Don't attempt to load it via init.d or crontab, that just causes headaches)
