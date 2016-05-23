@@ -2,7 +2,7 @@ Required: python3
 
 #Installation
 To get the script and run it manually:
-* open a Terminal (or crtl+alt+t)
+* open a Terminal (crtl+alt+t)
 * `cd ~/`
 * `git clone https://github.com/thirschbuechler/ubuntu-recentquicklists.git`
 * `cd ubuntu-recentquicklists`
