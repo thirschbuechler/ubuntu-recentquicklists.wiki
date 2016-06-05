@@ -17,16 +17,21 @@ Wine-apps (especially via PlayOnLinux, see "manual adding"), like
 
 Okular:make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
+
+If you don't see anything added to a taskbar-icon, make sure its "locked to launcher", run the `show_logging`-file and restart ubuntu-recentquicklists. Also make sure you've actually recently opened something;)
 #Manual adding
 * get a `.desktop`-file for your application _(i.e. from PlayOnLinux via `makeShortcut`)_
 * put it in `/usr/share/applications` and `chmod 644` it _(to match the other file's permissions)_
 * open it via `gedit` or some other text editor
 * make sure it has `Exec` and `MimeType` entries
-* for `MimeType` you may locate a similar app (e.g. EyeofGnome = "Image Viewer", named `eog.desktop` for IrfanView `i_view32.desktop` and transplant (copy) the `MimeType`-Section  
+* for `MimeType` you may locate a similar app (e.g. EyeofGnome = "Image Viewer", named `eog.desktop` for IrfanView `i_view32.desktop` and transplant (copy) the `MimeType`-Section (or add whatever mimetypes you like) 
 * Now, drag it to the unity launcher (NOT FROM DESKTOP)
-* manually (re)start ubuntu-recentquicklists, or log off and on again if you added it to the autorun-section (or kill all python3 programs)
-
+* manually (re)start ubuntu-recentquicklists
 
 Note: `/usr/share/applications` is the Unity-Launcher folder
+
+# (re)start
+manually (re)start ubuntu-recentquicklists, or log off and on again if you added it to the autorun-section (or kill all python3 programs)
+
 #Not supported
 * gnome-terminal (since it doesn't load files)
