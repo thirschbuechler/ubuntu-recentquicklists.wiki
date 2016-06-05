@@ -15,6 +15,6 @@ To get the script and run it manually:
 
 
 #Autorun
-For convenience you may add the script to Ubuntu's "Startup Applications" in the unity launcher.
+For convenience you may add the script to Ubuntu's "Startup Applications" (GUI program in the Unity launcher).
 
 (Note: That creates a `.desktop` file in `~/.config/autostart`. Don't attempt to load it via init.d or crontab ..just causes headaches..)
