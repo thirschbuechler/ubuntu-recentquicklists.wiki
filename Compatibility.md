@@ -40,4 +40,4 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 * open same file via different programs (see first paragraph of "Working")
 
 #My file gets opened by the wrong program
-see first paragraph of "Working"
+see first paragraph of "Working". You may want to restart ubuntu-recentquicklists after having from i.e. switched from evince to okular.
