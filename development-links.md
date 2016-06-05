@@ -7,3 +7,6 @@ http://stackoverflow.com/questions/24518522/run-python-script-at-startup-in-ubun
 http://askubuntu.com/questions/157281/how-do-i-add-an-icon-to-the-unity-dock-not-drag-and-drop/157288#157288
 
 how to kill the script: kill all python3 instances in gnome's system monitor;) However, if you simply rerun the script (after i.e. making changes), it usually disconnects the prior script from dbus and takes over (but old one stays in memory for some time if you don't kill it)
+
+#Why didn't i use init.d or crontab for autorun?
+Cause it sucks. I've had tons of issues trying to connect it to the current Xserver session.
