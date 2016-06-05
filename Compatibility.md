@@ -4,10 +4,12 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 * Nemo (file manager)
 * Libre Office (Writer, Calc, Impress)
 * Gedit
-* VLC
 * google-chrome (local html tested)
 * Firefox (tough i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all)
+* VLC
 * Audacity
+* Clementine
+* Evince (standard pdf viewer)
 
 Kde4-apps
 * Okular (pdf)
@@ -28,10 +30,14 @@ If you don't see anything added to a taskbar-icon, make sure its "locked to laun
 * Now, drag it to the unity launcher (NOT FROM DESKTOP)
 * manually (re)start ubuntu-recentquicklists
 
-Note: `/usr/share/applications` is the Unity-Launcher folder
+Note: `/usr/share/applications` is the Unity-Launcher folder, which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine.
 
 # (re)start
 manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or log off and on again if you added it to the autorun-programs 
 
 #Not supported
 * gnome-terminal (since it doesn't load files)
+* open same file via different programs (see first paragraph of "Working")
+
+#My file gets opened by the wrong program
+see first paragraph of "Working"
