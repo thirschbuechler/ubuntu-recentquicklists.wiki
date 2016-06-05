@@ -1,4 +1,5 @@
-Required: python3
+Required: python3, git, Ubuntu
+(i.e. `sudo apt-get install git python3`)
 
 #Installation
 To get the script and run it manually:
