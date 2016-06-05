@@ -1,6 +1,6 @@
 #Working
 tough most apps should work who are located in `/usr/share/applications`, but these are explicitly confirmed.
-Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in "Manual adding"
+Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in "Manual adding", as if a txt-file has been added to e.g. Libreoffice first, its e.g gedit-entry may point to libreoffice as well.
 * Nemo (file manager)
 * Libre Office (Writer, Calc, Impress)
 * Gedit
