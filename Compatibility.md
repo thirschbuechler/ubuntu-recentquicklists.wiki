@@ -1,6 +1,6 @@
 #Working
 tough most apps should work who are located in `/usr/share/applications`, but these are explicitly confirmed.
-Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in "Manual adding", as if e.g a txt-file has been added to Libreoffice first, its gedit-entry may point to libreoffice as well.
+Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in "Manual adding", as if e.g a txt-file has been added to Libreoffice first, its gedit-entry may point to libreoffice as well. The cheap solution however is to simply put gedit before libreoffice (taskbar vertical: put it to the top, taskbar horizontal: put it left)
 * Nemo (file manager)
 * Libre Office (Writer, Calc, Impress)
 * Gedit
@@ -31,7 +31,7 @@ If you don't see anything added to a taskbar-icon, make sure its "locked to laun
 Note: `/usr/share/applications` is the Unity-Launcher folder
 
 # (re)start
-manually (re)start ubuntu-recentquicklists, or log off and on again if you added it to the autorun-section (or kill all python3 programs)
+manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or log off and on again if you added it to the autorun-programs 
 
 #Not supported
 * gnome-terminal (since it doesn't load files)
