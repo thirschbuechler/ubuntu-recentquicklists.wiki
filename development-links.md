@@ -8,5 +8,5 @@ http://askubuntu.com/questions/157281/how-do-i-add-an-icon-to-the-unity-dock-not
 
 how to kill the script: kill all python3 instances in gnome's system monitor;) However, if you simply rerun the script (after i.e. making changes), it usually disconnects the prior script from dbus and takes over (but old one stays in memory for some time if you don't kill it). Also, for dev-purposes better run it via command line, as if you don't you may have added a syntax error, which would prevent the new instance from running.
 
-#Why didn't i use init.d or crontab for autorun?
+#Why didn't I use init.d or crontab for autorun?
 Cause it sucks. I've had tons of issues trying to connect it to the current Xserver session.
