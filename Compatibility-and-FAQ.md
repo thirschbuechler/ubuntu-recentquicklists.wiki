@@ -36,9 +36,9 @@ Note: `/usr/share/applications` is the Unity-Launcher folder, which means: Usual
 manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or log off and on again if you added it to the autorun-programs 
 
 #Not supported
-* gnome-terminal (since it doesn't load files)
+* (gnome-terminal recent commands (are not files))
 * open same file via different programs (see first paragraph of "Working")
-* manually removing files or excluding directories
+* manually removing files or excluding directories (possible workaround: Try this https://github.com/ssokolow/gtk-recent-scrubber, though i haven't)
 
 #My file gets opened by the wrong program
 see first paragraph of "Working". You may want to restart ubuntu-recentquicklists after having from i.e. switched from evince to okular.
