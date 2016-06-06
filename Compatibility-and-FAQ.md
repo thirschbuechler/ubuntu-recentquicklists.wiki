@@ -41,4 +41,4 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 * manually removing files or excluding directories (possible workaround: Try this https://github.com/ssokolow/gtk-recent-scrubber, though i haven't)
 
 #My file gets opened by the wrong program
-see first paragraph of "Working". You may want to restart ubuntu-recentquicklists after having from i.e. switched from evince to okular.
+see first paragraph of "Working". You may want to restart ubuntu-recentquicklists after having from i.e. switched from evince to okular, as if an taskbar-icon was added/removed the script has to be rerun (checks for that only on startup).
