@@ -5,13 +5,13 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 
 * Nemo (file manager)
 * Libre Office (Writer, Calc, Impress)
-* Gedit
+* gedit
 * google-chrome (local html tested)
-* Firefox (tough i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all)
+* Firefox (though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all)
 * VLC
 * Audacity
 * Clementine
-* Evince (standard pdf viewer)
+* Evince (pdf)
 
 Kde4-apps
 * Okular (pdf)
@@ -38,9 +38,10 @@ Note: `/usr/share/applications` is the Unity-Launcher folder, which means: Usual
 manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or log off and on again if you added it to the autorun-programs 
 
 #Not supported
-* (gnome-terminal recent commands (are not files))
+* (gnome-terminal recent commands: are not files)
 * open same file via different programs (see "My file gets opened by the wrong program")
 * manually removing files or excluding directories (possible workaround: Try this https://github.com/ssokolow/gtk-recent-scrubber, though i haven't)
+* also see: Github issues-tab
 
 #My file gets opened by the wrong program
 E.g. when a txt-file has been added to Libreoffice first, its gedit-entry may point to libreoffice as well. The cheap solution is to simply put gedit before libreoffice (taskbar vertical: put it to the top, taskbar horizontal: put it left).
