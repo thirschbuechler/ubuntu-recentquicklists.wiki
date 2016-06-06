@@ -22,7 +22,8 @@ Wine-apps (especially via PlayOnLinux, see "manual adding"), like
 Okular:make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
 
-If you don't see anything added to a taskbar-icon, make sure its "locked to launcher", run the `show_logging`-file and restart ubuntu-recentquicklists. Also make sure you've actually recently opened something which goes there;)
+
+
 #Manual adding
 * get a `.desktop`-file for your application _(i.e. from PlayOnLinux via `makeShortcut`)_
 * put it in `/usr/share/applications` and `chmod 644` it _(to match the other file's permissions)_
@@ -47,3 +48,8 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 E.g. when a txt-file has been added to Libreoffice first, its gedit-entry may point to libreoffice as well. The cheap solution is to simply put gedit before libreoffice (taskbar vertical: put it to the top, taskbar horizontal: put it left).
 
 This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see "Manual adding".
+
+#I've locked a app to the launcher (taskbar) but no recent files appear
+* Make sure you have corresponding recent files, ideally open and close something to trigger an update
+* Run the `show_logging`-file and then restart ubuntu-recentquicklists
+* If that doesn't suffice, have a look at "Manual adding"
