@@ -1,5 +1,6 @@
-Required: python3, git, Ubuntu
-(i.e. `sudo apt-get install git python3`)
+Required: python3, git, Ubuntu (incl. Unity, so at least Ubuntu 10.10 or something)
+
+(i.e. `sudo apt-get install git python3`, to get Unity you may have to upgrade Ubuntu itself)
 
 #Installation
 To get the script and run it manually:
