@@ -52,5 +52,5 @@ This is non-dependent on whether it's the default application or not, what count
 
 #I've locked a app to the launcher (taskbar) but no recent files appear
 * Make sure you have corresponding recent files, ideally open and close something to trigger an update
-* Run the `show_logging`-file and then restart ubuntu-recentquicklists
+* Go to your home-folder and open the log-file "ubuntu-recentquicklists.log"
 * If that doesn't suffice, have a look at "Manual adding"
