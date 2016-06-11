@@ -9,6 +9,8 @@ To get the script and run it manually:
 * `git clone https://github.com/thirschbuechler/ubuntu-recentquicklists.git`
 * `cd ubuntu-recentquicklists`
 * `sudo chmod a+x ubuntu-recentquicklists.py`
+* `sudo chmod a+x log.py`
+* `gedit log.py` and change the username from 'test' to your username (leave quotes, mind upper/lower case)
 * `python3 "ubuntu-recentquicklists.py"`, or simply run it via doubleclicking
 
 
