@@ -54,3 +54,7 @@ This is non-dependent on whether it's the default application or not, what count
 * Make sure you have corresponding recent files, ideally open and close something to trigger an update
 * Go to your home-folder and open the log-file "ubuntu-recentquicklists.log"
 * If that doesn't suffice, have a look at "Manual adding"
+
+#Sometimes notifications don't show up
+..though enabled in the config file (e.g. startupsplash, shortnagging).
+I've encountered this on having a fullscreen flash video (e.g. youtube html5) open on my second monitor: Notification bubbles may not show up at all, or on another monitor as expected.
