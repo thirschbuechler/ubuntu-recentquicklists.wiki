@@ -30,3 +30,6 @@ https://gist.github.com/candidtim/5663cc76aa329b2ddfb5
 and where you may get icons
 
 https://github.com/driftyco/ionicons/tree/master/png/512
+
+#Contribute!
+Maybe the functionality gets expanded, maybe someone makes a better version in another programming language, who knows. However, if someone wants to share his/her contribution I'd be happy to confirm the merger into the current dev branch once i've tried it out. I even appriciate half-way solutions, as it may always help someone else to finish the job at some point. You can always keep your code in the drawer, but what the heck, put it on github already so other people may use it as well;)
