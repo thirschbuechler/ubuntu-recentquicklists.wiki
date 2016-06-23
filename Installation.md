@@ -1,6 +1,8 @@
 Required: python3, git, Ubuntu (incl. Unity, so at least Ubuntu 10.10 or something)
 
-(i.e. `sudo apt-get install git python3`, to get Unity you may have to upgrade Ubuntu itself)
+(i.e. `sudo apt-get install git python3`)
+
+For a more user-friendly installation approach, please visit [Instructables](http://www.instructables.com/id/Ubuntu-Recent-Files-Quicklists-Like-on-Windows-in-/).
 
 #Installation
 To get the script and run it manually:
