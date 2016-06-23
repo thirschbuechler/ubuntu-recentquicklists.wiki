@@ -1,4 +1,4 @@
-In the configuration-file urq.conf (same folder as script) you can tweak the following settings:
+In the configuration-file `urq.conf` (same folder as script) you can tweak the following settings:
 
 * maxage [in days]: files which were opened/modified more  days ago than specified, will be left out
 * onlycritical [True/False]: only log events which prevent script execution
