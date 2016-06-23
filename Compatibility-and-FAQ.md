@@ -1,4 +1,4 @@
-#Working
+#Confirmed
 though most apps should work (who are located in `/usr/share/applications` aka the unity dash folder), these are explicitly confirmed.
 Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in 
 "Manual adding".
