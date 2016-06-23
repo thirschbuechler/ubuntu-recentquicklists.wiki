@@ -44,6 +44,7 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 * manually removing files or excluding directories (possible workaround: Try this https://github.com/ssokolow/gtk-recent-scrubber, though i haven't)
 * also see: Github issues-tab
 * automatically detect a change in launchers: Manually re-run script (e.g. launcher added but no recent files show up, or e.g. launcher gedit placed before libreoffice but the latter still opens txt files)
+* rightclick-actions like "lock" or "remove" (Ubuntu's interface doesn't allow that: https://wiki.ubuntu.com/Unity/LauncherAPI)
 
 #My file gets opened by the wrong program
 E.g. when a txt-file has been added to Libreoffice first, its gedit-entry may point to libreoffice as well. The cheap solution is to simply put gedit before libreoffice (taskbar vertical: put it to the top, taskbar horizontal: put it left).
