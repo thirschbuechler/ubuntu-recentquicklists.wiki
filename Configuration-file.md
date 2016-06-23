@@ -1,10 +1,11 @@
-In the configuration-file `urq.conf` (same folder as script) you can tweak the following settings:
+In the configuration-file `urq.conf` (same folder as script) you can tweak the following settings (after having run the script at least once):
 
-* maxage [in days]: files which were opened/modified more  days ago than specified, will be left out
-* onlycritical [True/False]: only log events which prevent script execution
-* verboselogging [True/False]: also log minor activites
-* startupsplash [True/False]: show a notification bubble on script startup?
-* shortnagging [True/False]: If I try opening a renamed/moved/deleted file, keep the notification short
+* **maxage** [in days]: files which were opened/modified more  days ago than specified, will be left out
+* **onlycritical** [True/False]: only log events which prevent script execution
+* **verboselogging** [True/False]: also log minor activites
+* **startupsplash** [True/False]: show a notification bubble on script startup
+* **shortnagging** [True/False]: If I try opening a renamed/moved/deleted file, keep the notification short
+* **showfullpath** [True/False]: shall the quicklists contain the path as well
 
 logging-file is named `ubuntu-recentquicklists.out` (also same folder as script)
 
