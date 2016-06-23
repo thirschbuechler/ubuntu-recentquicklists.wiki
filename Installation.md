@@ -10,10 +10,7 @@ To get the script and run it manually:
 * `cd ubuntu-recentquicklists`
 * `sudo chmod a+x ubuntu-recentquicklists.py`
 * `sudo chmod a+x log.py`
-* `gedit log.py` and change the username from 'test' to your username (leave quotes, mind upper/lower case)
-* `python3 "ubuntu-recentquicklists.py"`, or simply run it via doubleclicking
-
-
+* `python3 "ubuntu-recentquicklists.py"` (or simply run the script via double-click)
 
 
 
