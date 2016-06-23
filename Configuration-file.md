@@ -1,0 +1,11 @@
+In the configuration-file urq.conf (same folder as script) you can tweak the following settings:
+
+* maxage [in days]: files which were opened/modified more  days ago than specified, will be left out
+* onlycritical [True/False]: only log events which prevent script execution
+* verboselogging [True/False]: also log minor activites
+* startupsplash [True/False]: show a notification bubble on script startup?
+* shortnagging [True/False]: If I try opening a renamed/moved/deleted file, keep the notification short
+
+logging-file is named `ubuntu-recentquicklists.out` (also same folder as script)
+
+Please note that broken entries (e.g. `maxage = vanilla`) may prevent the script from running at all, so be careful, and rename/delete the settings file if the script doesn't run. It gets generated automatically with the default values, once deleted.
