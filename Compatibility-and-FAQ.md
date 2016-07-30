@@ -5,8 +5,8 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 
 * Libre Office (Writer<sup>[1](#ft1)</sup>, Calc, Impress)
 * gedit<sup>[2](#ft2)</sup>
-* Google-chrome (local html tested)
-* Firefox<sup>[3](#ft3)</sup>
+* Google-chrome (local html)
+* Firefox<sup>[3](#ft3)</sup>  (local html)
 * VLC
 * Audacity
 * Clementine
@@ -14,7 +14,7 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 
 <a name="ft1">1</a>: Writer suggestion: remove `text/plain;` from `MimeType=`
 
-<a name="ft2">2</a>: before 16.04, after: mimetype needs to be set manually: add `MimeType=text/plain;`
+<a name="ft2">2</a>: before Ubuntu 16.04, after: mimetype may need to be set manually: add `MimeType=text/plain;`
 
 <a name="ft3">3</a>: though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all
 
