@@ -1,11 +1,12 @@
 In the configuration-file `urq.conf` (same folder as script) you can tweak the following settings (after having run the script at least once):
 
-* **maxage** [in days/minutes<sup>[1](#ft1)</sup>]: files which were opened/modified more  days ago than specified, will be left out
+* **maxage** [integer in days/minutes<sup>[1](#ft1)</sup>]: files which were opened/modified more  days ago than specified, will be left out
 * **onlycritical** [True/False]: only log events which prevent script execution _(syntax errors due to changes in pythoncode only get caugth by the terminal, though)_
 * **verboselogging** [True/False]: also log minor activites
 * **startupsplash** [True/False]: show a notification bubble on script startup
 * **shortnagging** [True/False]: If I try opening a renamed/moved/deleted file, keep the notification short
 * **showfullpath** [True/False]: shall the quicklists contain the path as well
+* **maxentriesperlist** [integer]: how many entries each single quicklist may have (can prevent labyrinth of files / screen clipping)
 
 <a name="ft1">1</a>: since my Upgrade to Ubuntu 16.04 I have the impression it's minutes.. why the hell would the Gtk team change that? dunno.. (30.July.16)
 
