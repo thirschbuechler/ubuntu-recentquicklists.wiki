@@ -3,10 +3,11 @@ though most apps should work (who are located in `/usr/share/applications` aka t
 Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in 
 "Manual adding".
 
-* Nemo (file manager)
+* Nemo (file manager, from webupd8 repo)
 * Libre Office (Writer, Calc, Impress)
-* gedit
-* google-chrome (local html tested)
+* Libre Office Writer suggestion: remove "MimeType=text/plain;"
+* gedit (before 16.04, after: mimetype needs to be set manually: add "MimeType=text/plain;")
+* Google-chrome (local html tested)
 * Firefox (though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all)
 * VLC
 * Audacity
