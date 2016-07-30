@@ -4,15 +4,20 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 "Manual adding".
 
 * Nemo (file manager, from webupd8 repo)
-* Libre Office (Writer, Calc, Impress)
-* Libre Office Writer suggestion: remove "MimeType=text/plain;"
-* gedit (before 16.04, after: mimetype needs to be set manually: add "MimeType=text/plain;")
+* Libre Office (Writer<sup>[1](#ft1)</sup>, Calc, Impress)
+* gedit<sup>[2](#ft2)</sup>
 * Google-chrome (local html tested)
-* Firefox (though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all)
+* Firefox<sup>[3](#ft3)</sup>
 * VLC
 * Audacity
 * Clementine
 * Evince (pdf)
+
+<a name="ft1">1</a>: Writer suggestion: remove "MimeType=text/plain;"
+
+<a name="ft2">2</a>: before 16.04, after: mimetype needs to be set manually: add "MimeType=text/plain;"
+
+<a name="ft3">3</a>: though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all
 
 Kde4-apps
 * Okular (pdf)
