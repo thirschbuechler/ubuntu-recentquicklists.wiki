@@ -38,7 +38,7 @@ Okular:make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (att
 * Now, drag it to the unity launcher (NOT FROM DESKTOP)
 * manually (re)start ubuntu-recentquicklists
 
-Note: `/usr/share/applications` is the Unity-Launcher folder, which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine.
+Note: `/usr/share/applications` is the Unity-Launcher folder, which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine. Also, if you happen to upgrade Ubuntu instead of making a clean install, the upgrade process creates duplicate entries, unfortunately.
 
 To find out the mimetype of any file, you can upload a dummy file of the same type to http://mime.ritey.com/ (e.g. python --> `text/x-python;`).
 # (re)start
