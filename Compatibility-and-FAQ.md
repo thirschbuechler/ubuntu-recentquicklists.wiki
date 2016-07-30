@@ -12,9 +12,9 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 * Clementine
 * Evince (standard pdf reader)
 
-<a name="ft1">1</a>: Writer suggestion: remove "MimeType=text/plain;"
+<a name="ft1">1</a>: Writer suggestion: remove `text/plain;` from `MimeType=`
 
-<a name="ft2">2</a>: before 16.04, after: mimetype needs to be set manually: add "MimeType=text/plain;"
+<a name="ft2">2</a>: before 16.04, after: mimetype needs to be set manually: add `MimeType=text/plain;`
 
 <a name="ft3">3</a>: though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all
 
