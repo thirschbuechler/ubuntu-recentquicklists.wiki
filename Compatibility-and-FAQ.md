@@ -1,9 +1,8 @@
 #Confirmed
-though most apps should work (who are located in `/usr/share/applications` aka the unity dash folder), these are explicitly confirmed.
+though most apps should work (who are located in `/usr/share/applications` aka the unity dash apps folder), these are explicitly confirmed.
 Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in 
 "Manual adding".
 
-* Nemo (file manager, from webupd8 repo)
 * Libre Office (Writer<sup>[1](#ft1)</sup>, Calc, Impress)
 * gedit<sup>[2](#ft2)</sup>
 * Google-chrome (local html tested)
@@ -11,7 +10,7 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 * VLC
 * Audacity
 * Clementine
-* Evince (pdf)
+* Evince (standard pdf reader)
 
 <a name="ft1">1</a>: Writer suggestion: remove "MimeType=text/plain;"
 
@@ -41,6 +40,7 @@ Okular:make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (att
 
 Note: `/usr/share/applications` is the Unity-Launcher folder, which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine.
 
+To find out the mimetype of any file, you can upload a dummy file of the same type to http://mime.ritey.com/ (e.g. python --> `text/x-python;`).
 # (re)start
 manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or log off and on again if you added it to the autorun-programs 
 
