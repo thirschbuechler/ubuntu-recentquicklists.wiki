@@ -17,4 +17,4 @@ Please note that broken entries (e.g. `maxage = vanilla`) may prevent the script
 #Warning!
 If you turn logging on, keep in mind:
 * it can be taxing on your drive, if you use a SD-card (e.g. Raspberry Pi)
-* the logfile doesn't get deleted automatically
+* the logfile doesn't get deleted automatically (size-limited, though)
