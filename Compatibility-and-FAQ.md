@@ -35,8 +35,8 @@ Okular:make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (att
 * open it via `gedit` or some other text editor
 * make sure it has `Exec` and `MimeType` entries
 * for `MimeType` you may locate a similar app (e.g. EyeofGnome = "Image Viewer", named `eog.desktop` for IrfanView `i_view32.desktop` and transplant (copy) the `MimeType`-Section (or add whatever mimetypes you like) 
-* Now, drag it to the unity launcher (NOT FROM DESKTOP)
-* manually (re)start ubuntu-recentquicklists
+* Now, drag it to the unity launcher (from this folder, NOT FROM DESKTOP)
+* manually (re)start ubuntu-recentquicklists (e.g. start new instance, or logoff/logon again)
 
 Note: `/usr/share/applications` is the Unity-Launcher folder, which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine. Also, if you happen to upgrade Ubuntu instead of making a clean install, the upgrade process creates duplicate entries, unfortunately.
 
