@@ -27,6 +27,8 @@ Wine-apps (especially via PlayOnLinux, see "manual adding"), like
 Okular:make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
 
+#Issues
+* Nemo (FileManager, Webupd8 repo): loses its own quicklist (home items + bookmarks) when URQ entries appear, which seems to only happen randomly
 
 
 #Manual adding
