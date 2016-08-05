@@ -1,16 +1,18 @@
 #Confirmed
-though most apps should work (who are located in `/usr/share/applications` aka the unity dash apps folder), these are explicitly confirmed.
+though any apps which handle files should work (and also have shortcuts in `/usr/share/applications` aka the unity dash apps folder), these are explicitly confirmed.
 Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in 
 "Manual adding".
 
 * Libre Office (Writer<sup>[1](#ft1)</sup>, Calc, Impress)
-* gedit<sup>[2](#ft2)</sup>
+* gedit<sup>[2](#ft2)</sup> (standard plain text editor)
 * Google-chrome (local html)
 * Firefox<sup>[3](#ft3)</sup>  (local html)
 * VLC
 * Audacity
 * Clementine
 * Evince (standard pdf reader)
+* Vivaldi browser
+* Atom text editor
 
 <a name="ft1">1</a>: Writer suggestion: remove `text/plain;` from `MimeType=`
 
@@ -24,12 +26,13 @@ Kde4-apps
 Wine-apps (especially via PlayOnLinux, see "manual adding"), like
 * IrfanView
 
-Okular:make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
+Okular: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
 
-#Issues
+#Known Issues
 * Nemo (FileManager, Webupd8 repo): loses its own quicklist (home items + bookmarks) when URQ entries appear, which seems to only happen randomly
 
+If you want to report an issue because yours isn't listed in the wiki here or give feedback, you may [open a new issue](https://github.com/thirschbuechler/ubuntu-recentquicklists/issues).
 
 #Manual adding
 * get a `.desktop`-file for your application _(i.e. from PlayOnLinux via `makeShortcut`)_
@@ -48,15 +51,11 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 
 #Not supported
 * (gnome-terminal recent commands: are not files)
-* open same file via different programs (see "My file gets opened by the wrong program")
 * manually removing files or excluding directories (possible workaround: Try this https://github.com/ssokolow/gtk-recent-scrubber, though i haven't)
 * also see: Github issues-tab
 * automatically detect a change in launchers: Manually re-run script (e.g. launcher added but no recent files show up, or e.g. launcher gedit placed before libreoffice but the latter still opens txt files)
 * rightclick-actions like "lock" or "remove" (Ubuntu's interface doesn't allow that: https://wiki.ubuntu.com/Unity/LauncherAPI)
 * recognizing renamed/moved/deleted files right away: see https://bugzilla.gnome.org/show_bug.cgi?id=137278
-
-#My file gets opened by the wrong program
-E.g. when a txt-file has been added to Libreoffice first, its gedit-entry may point to libreoffice as well. The cheap solution is to simply put gedit before libreoffice (taskbar vertical: put it to the top, taskbar horizontal: put it left).
 
 This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see "Manual adding".
 
