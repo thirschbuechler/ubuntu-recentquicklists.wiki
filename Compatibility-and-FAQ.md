@@ -29,11 +29,6 @@ Wine-apps (especially via PlayOnLinux, see "manual adding"), like
 Okular: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
 
-#Known Issues
-* Nemo (FileManager, Webupd8 repo): loses its own quicklist (home items + bookmarks) when URQ entries appear, which seems to only happen randomly
-
-If you want to report an issue because yours isn't listed in the wiki here or give feedback, you may [open a new issue](https://github.com/thirschbuechler/ubuntu-recentquicklists/issues).
-
 #Manual adding
 * get a `.desktop`-file for your application _(i.e. from PlayOnLinux via `makeShortcut`)_
 * put it in `/usr/share/applications` and `chmod 644` it _(to match the other file's permissions)_
@@ -59,9 +54,15 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 
 This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see "Manual adding".
 
+#Known Issues
+* Nemo (FileManager, Webupd8 repo): loses its own quicklist (home items + bookmarks) when URQ entries appear, which seems to only happen randomly
+
+If you want to report an issue because yours isn't listed in the wiki here or give feedback, you may [open a new issue](https://github.com/thirschbuechler/ubuntu-recentquicklists/issues).
+
+
 #I've locked a app to the launcher (taskbar) but no recent files appear
 * Make sure you have corresponding recent files, ideally open and close something to trigger an update
-* Go to your home-folder and open the log-file "ubuntu-recentquicklists.log"
+* Go to your home-folder and open the log-file "urq.log"
 * If that doesn't suffice, have a look at "Manual adding"
 
 #Sometimes notifications don't show up
