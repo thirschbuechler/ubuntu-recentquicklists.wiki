@@ -17,6 +17,6 @@ To get the script and run it manually:
 
 
 #Autorun
-For convenience you may add the script to Ubuntu's "Startup Applications" (gnome-session-properties).
+For convenience you may add the script to Ubuntu's "Startup Applications": run `gnome-session-properties` and add it there via `add`, then click`browse` and goto home - ubuntu-recentquicklists - ubuntu-recentquicklists.py. Then add `urq` as name, and a description to remember why you've put it there, done.
 
 (Note: That creates a `.desktop` file in `~/.config/autostart`. Don't attempt to load it via init.d or crontab ..just causes headaches..)
