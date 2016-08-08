@@ -61,6 +61,7 @@ If you want to report an issue because yours isn't listed in the wiki here or gi
 
 
 #I've locked a app to the launcher (taskbar) but no recent files appear
+* Log off and on again
 * Make sure you have corresponding recent files, ideally open and close something to trigger an update
 * Go to your home-folder and open the log-file "urq.log"
 * If that doesn't suffice, have a look at "Manual adding"
