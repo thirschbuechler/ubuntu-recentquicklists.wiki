@@ -2,7 +2,7 @@ Welcome to the ubuntu-recentquicklists wiki!
 
 Check out the navigation-menu on the right.
 
-(Please mind that the wiki only covers the newest master code, not necessarily the latest release)
+From now on (V1.1) the wiki will only cover the newest release (currently: V1.1). Changes and new features of the main-branch may be documented in the file `CHANGELOG.md`.
 
 Screenshots:
 
