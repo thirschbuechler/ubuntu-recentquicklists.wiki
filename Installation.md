@@ -20,3 +20,6 @@ To get the script and run it manually:
 For convenience you may add the script to Ubuntu's "Startup Applications": run `gnome-session-properties` and add it there via `add`, then click`browse` and goto home - ubuntu-recentquicklists - ubuntu-recentquicklists.py. Then add `urq` as name, and a description to remember why you've put it there, done.
 
 (Note: That creates a `.desktop` file in `~/.config/autostart`. Don't attempt to load it via init.d or crontab ..just causes headaches..)
+
+#Update
+To update to the current version, you can simply perform the installation procedure all over again. However, if you care to keep it clean, please delete the old installation first(you can keep `urq.conf` though, if you want to).
