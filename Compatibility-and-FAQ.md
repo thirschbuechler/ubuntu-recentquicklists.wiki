@@ -44,17 +44,17 @@ Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/th
 
 Note: `/usr/share/applications` is the Unity-Launcher folder (root permissions for change required), which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine. Also, if you happen to upgrade Ubuntu instead of making a clean install, the upgrade process creates duplicate entries, unfortunately.
 
-To find out the mimetype of any file, you can upload a dummy file of the same type to http://mime.ritey.com/ (e.g. python --> `text/x-python;`).
+To find out the mimetype of any file, you can upload a (dummy) file of the same type (suffix) [here](http://mime.ritey.com/) (e.g. python --> `text/x-python;`).
 # (re)start
 manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or log off and on again if you added it to the autorun-programs 
 
 #Not supported
 * (gnome-terminal recent commands: are not files)
-* manually removing files or excluding directories (possible workaround: Try this https://github.com/ssokolow/gtk-recent-scrubber, though i haven't)
+* manually removing files or excluding directories (possible workaround: Try [this](https://github.com/ssokolow/gtk-recent-scrubber), though be warned I haven't)
 * also see: Github issues-tab
-* automatically detect a change in launchers: Manually re-run script (e.g. launcher added but no recent files show up, or e.g. launcher gedit placed before libreoffice but the latter still opens txt files)
-* rightclick-actions like "lock" or "remove" (Ubuntu's interface doesn't allow that: https://wiki.ubuntu.com/Unity/LauncherAPI)
-* recognizing renamed/moved/deleted files right away: see https://bugzilla.gnome.org/show_bug.cgi?id=137278
+* automatically detect a change in launchers: Manually re-run script (e.g. launcher added but no recent files show up)
+* rightclick-actions like "lock" or "remove" (Unity doesnt' seem to have a builtin function to do [that](https://wiki.ubuntu.com/Unity/LauncherAPI))
+* recognizing renamed/moved/deleted files right away: see [here](https://bugzilla.gnome.org/show_bug.cgi?id=137278)
 
 This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see "Manual adding".
 
