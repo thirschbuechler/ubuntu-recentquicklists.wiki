@@ -13,12 +13,15 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 * Evince (standard pdf reader)
 * Vivaldi browser
 * Atom text editor
+* Foxit pdf Reader<sup>[4](#ft4)</sup> (linux version)
 
 <a name="ft1">1</a>: Writer suggestion: remove `text/plain;` from `MimeType=`
 
 <a name="ft2">2</a>: before Ubuntu 16.04, after: mimetype may need to be set manually: add `MimeType=text/plain;`
 
 <a name="ft3">3</a>: though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all
+
+<a name="ft4">4</a>: go to `~/.local/share/applications`, find "Foxit.desktop" and proceed to Manual adding (below)
 
 Kde4-apps
 * Okular (pdf)
@@ -38,7 +41,7 @@ Okular: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (at
 * Now, drag it to the unity launcher (from this folder, NOT FROM DESKTOP)
 * manually (re)start ubuntu-recentquicklists (e.g. start new instance, or logoff/logon again)
 
-Note: `/usr/share/applications` is the Unity-Launcher folder, which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine. Also, if you happen to upgrade Ubuntu instead of making a clean install, the upgrade process creates duplicate entries, unfortunately.
+Note: `/usr/share/applications` is the Unity-Launcher folder (root permissions for change required), which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine. Also, if you happen to upgrade Ubuntu instead of making a clean install, the upgrade process creates duplicate entries, unfortunately.
 
 To find out the mimetype of any file, you can upload a dummy file of the same type to http://mime.ritey.com/ (e.g. python --> `text/x-python;`).
 # (re)start
