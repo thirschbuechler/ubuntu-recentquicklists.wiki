@@ -15,21 +15,22 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 * Atom text editor
 * Foxit pdf Reader<sup>[4](#ft4)</sup> (linux version)
 
+Kde4-apps
+* Okular<sup>[5](#ft5)</sup> (pdf)
+
+Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding)), like
+* IrfanView
+
+
 <a name="ft1">1</a>: Writer suggestion: remove `text/plain;` from `MimeType=`
 
 <a name="ft2">2</a>: before Ubuntu 16.04, after: mimetype may need to be set manually: add `MimeType=text/plain;`
 
 <a name="ft3">3</a>: though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all
 
-<a name="ft4">4</a>: go to `~/.local/share/applications`, find "Foxit.desktop" and proceed to Manual adding (below)
+<a name="ft4">4</a>: go to `~/.local/share/applications`, find "Foxit.desktop" and proceed to [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding) 
 
-Kde4-apps
-* Okular (pdf)
-
-Wine-apps (especially via PlayOnLinux, see "manual adding"), like
-* IrfanView
-
-Okular: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
+<a name="ft5">5</a>: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
 
 #Manual adding
@@ -67,7 +68,7 @@ If you want to report an issue because yours isn't listed in the wiki here or gi
 * Log off and on again
 * Make sure you have corresponding recent files, ideally open and close something to trigger an update
 * Go to your home-folder and open the log-file "urq.log"
-* If that doesn't suffice, have a look at "Manual adding"
+* If that doesn't suffice, have a look at [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding)
 
 #Sometimes notifications don't show up
 ..though enabled in the config file (e.g. startupsplash, shortnagging).
