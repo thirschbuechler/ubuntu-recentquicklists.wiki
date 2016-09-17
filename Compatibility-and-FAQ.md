@@ -73,3 +73,9 @@ If you want to report an issue because yours isn't listed in the wiki here or gi
 #Sometimes notifications don't show up
 ..though enabled in the config file (e.g. startupsplash, shortnagging).
 I've encountered this on having a fullscreen flash video (e.g. youtube html5) open on my second monitor: Notification bubbles may not show up at all, or on another monitor as expected.
+
+#Launcher duplicate iconless icon
+see [askubuntu](http://askubuntu.com/questions/465288/launcher-duplicate-iconless-icon)
+
+#Why does my launcher open under a sperate icon
+see [askubuntu](http://askubuntu.com/questions/648434/why-does-my-custom-launcher-open-under-a-separate-icon)
