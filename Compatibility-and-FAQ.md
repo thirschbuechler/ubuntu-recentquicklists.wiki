@@ -77,5 +77,5 @@ I've encountered this on having a fullscreen flash video (e.g. youtube html5) op
 #Launcher duplicate iconless icon
 see [askubuntu](http://askubuntu.com/questions/465288/launcher-duplicate-iconless-icon)
 
-#Why does my launcher open under a sperate icon
+#Why does my launcher open under a separate icon
 see [askubuntu](http://askubuntu.com/questions/648434/why-does-my-custom-launcher-open-under-a-separate-icon)
