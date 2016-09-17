@@ -28,7 +28,7 @@ Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/th
 
 <a name="ft3">3</a>: though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all
 
-<a name="ft4">4</a>: go to `~/.local/share/applications`, find "Foxit.desktop" and proceed to [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding) 
+<a name="ft4">4</a>: go to `~/.local/share/applications`, find "Foxit.desktop" and proceed to [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding). Also see [duplicate iconless icon](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#launcher-duplicate-iconless-icon-grey-with-questionmark)
 
 <a name="ft5">5</a>: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
