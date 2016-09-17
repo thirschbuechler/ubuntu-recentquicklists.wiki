@@ -74,7 +74,7 @@ If you want to report an issue because yours isn't listed in the wiki here or gi
 ..though enabled in the config file (e.g. startupsplash, shortnagging).
 I've encountered this on having a fullscreen flash video (e.g. youtube html5) open on my second monitor: Notification bubbles may not show up at all, or on another monitor as expected.
 
-#Launcher duplicate iconless icon
+#Launcher duplicate iconless icon (grey with questionmark)
 see [askubuntu](http://askubuntu.com/questions/465288/launcher-duplicate-iconless-icon)
 
 #Why does my launcher open under a separate icon
