@@ -1,7 +1,7 @@
 #Confirmed
 though any file-handling apps should work (which have `.desktop` files in `/usr/share/applications` aka the unity dash apps folder), these are explicitly confirmed.
 Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in 
-[Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ/_edit#manual-adding) _(this may or may not also change the way Ubuntu suggests apps in the "open with" files dialog)_.
+[Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ/_edit#manual-adding) _(this also change the way Ubuntu suggests apps in the "open with" files dialog)_.
 
 * Libre Office (Writer<sup>[1](#ft1)</sup>, Calc, Impress)
 * gedit<sup>[2](#ft2)</sup> (standard plain text editor)
