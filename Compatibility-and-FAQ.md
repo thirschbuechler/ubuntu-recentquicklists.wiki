@@ -1,7 +1,7 @@
 #Confirmed
-though any apps which handle files should work (and also have shortcuts in `/usr/share/applications` aka the unity dash apps folder), these are explicitly confirmed.
+though any file-handling apps should work (which have `.desktop` files in `/usr/share/applications` aka the unity dash apps folder), these are explicitly confirmed.
 Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in 
-"Manual adding" _(this may or may not also change the way Ubuntu suggests apps in the "open with" files dialog)_.
+[Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ/_edit#manual-adding) _(this may or may not also change the way Ubuntu suggests apps in the "open with" files dialog)_.
 
 * Libre Office (Writer<sup>[1](#ft1)</sup>, Calc, Impress)
 * gedit<sup>[2](#ft2)</sup> (standard plain text editor)
@@ -53,7 +53,7 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 * manually removing files or excluding directories (possible workaround: Try [this](https://github.com/ssokolow/gtk-recent-scrubber), though be warned I haven't)
 * also see: Github issues-tab
 * automatically detect a change in launchers: Manually re-run script (e.g. launcher added but no recent files show up)
-* rightclick-actions like "lock" or "remove" (Unity doesnt' seem to have a builtin function to do [that](https://wiki.ubuntu.com/Unity/LauncherAPI))
+* rightclick-actions like "lock" or "remove" (Unity doesnt' seem to have a builtin function to do that, see  [Unity API](https://wiki.ubuntu.com/Unity/LauncherAPI) [and askubuntu](http://askubuntu.com/questions/824555/submenu-items-in-unity-launcher-dynamic-quicklist)), but the `[file pinning]`-switch seems to be a sufficient workaround ;)
 * recognizing renamed/moved/deleted files right away: see [here](https://bugzilla.gnome.org/show_bug.cgi?id=137278)
 
 This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see "Manual adding".
@@ -64,18 +64,20 @@ This is non-dependent on whether it's the default application or not, what count
 If you want to report an issue because yours isn't listed in the wiki here or give feedback, you may [open a new issue](https://github.com/thirschbuechler/ubuntu-recentquicklists/issues).
 
 
-#I've locked a app to the launcher (taskbar) but no recent files appear
+##I've locked a app to the launcher (taskbar) but no recent files appear
+steps to try:
+* Have a look at [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding)
 * Log off and on again
 * Make sure you have corresponding recent files, ideally open and close something to trigger an update
-* Go to your home-folder and open the log-file "urq.log"
-* If that doesn't suffice, have a look at [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding)
+* Go to your home-folder, ubuntu-recentquicklists, and open the log-file "urq.log"
+* Try running the script via terminal
 
-#Sometimes notifications don't show up
+##Sometimes notifications don't show up
 ..though enabled in the config file (e.g. startupsplash, shortnagging).
 I've encountered this on having a fullscreen flash video (e.g. youtube html5) open on my second monitor: Notification bubbles may not show up at all, or on another monitor as expected.
 
-#Launcher duplicate iconless icon (grey with questionmark)
+##Launcher duplicate iconless icon (grey with questionmark)
 see [askubuntu](http://askubuntu.com/questions/465288/launcher-duplicate-iconless-icon)
 
-#Why does my launcher open under a separate icon
+##Why does my launcher open under a separate icon
 see [askubuntu](http://askubuntu.com/questions/648434/why-does-my-custom-launcher-open-under-a-separate-icon)
