@@ -21,7 +21,7 @@ http://stackoverflow.com/questions/24518522/run-python-script-at-startup-in-ubun
 http://askubuntu.com/questions/157281/how-do-i-add-an-icon-to-the-unity-dock-not-drag-and-drop/157288#157288
 
 #How to make an appindicator-icon 
-In case you want to make it easier to change a setting on the fly, and want to give it a go yourself:
+Looked into it, but scrapped the idea for now
 
 http://candidtim.github.io/appindicator/2014/09/13/ubuntu-appindicator-step-by-step.html
 
