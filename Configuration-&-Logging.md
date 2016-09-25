@@ -11,7 +11,7 @@ Please note that broken entries (e.g. `maxage = vanilla`) may prevent the script
 * **startupsplash** [True/False]: show a notification bubble on script startup
 * **shortnagging** [True/False]: when opening a renamed/moved/deleted file, keep the notification short
 * **showfullpath** [True/False]: shall the quicklists contain the path as well
-* **maxentriesperlist** [integer]: how many entries each single quicklist may have (can prevent labyrinth of files / screen clipping)
+* **maxentriesperlist** [integer]: how many entries each list may have (can prevent labyrinth of files / screen clipping)
 * **resolvesymlinks** [True/False]: makes quicklists read "The_file" instead of "The_Link_to_the_file"
 
 ##Settings per Launcher
