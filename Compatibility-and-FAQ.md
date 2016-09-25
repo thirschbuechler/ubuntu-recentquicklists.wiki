@@ -59,7 +59,7 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see "Manual adding".
 
 #Known Issues
-* Nemo (FileManager, Webupd8 repo): loses its own quicklist (home items + bookmarks) when URQ entries appear, which seems to only happen randomly
+* Nemo (FileManager, Webupd8 repo): loses its own quicklist (home items + bookmarks) when URQ entries appear, which seems to only happen randomly: Set [maxentriesperlist](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher) option for nemo to 0
 
 If you want to report an issue because yours isn't listed in the wiki here or give feedback, you may [open a new issue](https://github.com/thirschbuechler/ubuntu-recentquicklists/issues).
 
@@ -73,7 +73,7 @@ steps to try:
 * Try running the script via terminal
 
 ##Sometimes notifications don't show up
-..though enabled in the config file (e.g. startupsplash, shortnagging).
+..though enabled in the config file (e.g. [startupsplash, shortnagging](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging)).
 I've encountered this on having a fullscreen flash video (e.g. youtube html5) open on my second monitor: Notification bubbles may not show up at all, or on another monitor as expected.
 
 ##Launcher duplicate iconless icon (grey with questionmark)
