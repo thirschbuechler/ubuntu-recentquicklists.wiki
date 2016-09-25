@@ -1,4 +1,5 @@
-
+#Feature list for upcoming release
+See [projects-tab](https://github.com/thirschbuechler/ubuntu-recentquicklists/projects)
 
 #How to kill the script
 kill all python3 instances in gnome's system monitor;) However, if you simply rerun the script (after i.e. making changes), it usually disconnects the prior script from dbus and takes over (but old one stays in memory for some time if you don't kill it). Also, for dev-purposes better run it via command line, as if you don't you may have added a syntax error, which would prevent the new instance from running.
