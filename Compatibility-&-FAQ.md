@@ -1,7 +1,7 @@
 #Confirmed
 though any file-handling apps should work (which have `.desktop` files in `/usr/share/applications` aka the unity dash apps folder), these are explicitly confirmed.
 Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in 
-[Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ/_edit#manual-adding) _(this also change the way Ubuntu suggests apps in the "open with" files dialog)_.
+[Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ/_edit#manual-adding) _(this also change the way Ubuntu suggests apps in the "open with" files dialog)_.
 
 * Libre Office (Writer<sup>[1](#ft1)</sup>, Calc, Impress)
 * gedit<sup>[2](#ft2)</sup> (standard plain text editor)
@@ -18,7 +18,7 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 Kde4-apps
 * Okular<sup>[5](#ft5)</sup> (pdf)
 
-Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding)), like
+Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#manual-adding)), like
 * IrfanView
 
 
@@ -28,7 +28,7 @@ Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/th
 
 <a name="ft3">3</a>: though i'd suggest removing its graphic-mimetypes, it's no damn image viewer after all
 
-<a name="ft4">4</a>: go to `~/.local/share/applications`, find "Foxit.desktop" and proceed to [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding). Also see [duplicate iconless icon](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#launcher-duplicate-iconless-icon-grey-with-questionmark)
+<a name="ft4">4</a>: go to `~/.local/share/applications`, find "Foxit.desktop" and proceed to [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#manual-adding). Also see [duplicate iconless icon](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#launcher-duplicate-iconless-icon-grey-with-questionmark)
 
 <a name="ft5">5</a>: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
@@ -66,7 +66,7 @@ If you want to report an issue because yours isn't listed in the wiki here or gi
 
 ##I've locked a app to the launcher (taskbar) but no recent files appear
 steps to try:
-* Have a look at [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-and-FAQ#manual-adding)
+* Have a look at [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#manual-adding)
 * Log off and on again
 * Make sure you have corresponding recent files, ideally open and close something to trigger an update
 * Go to your home-folder, ubuntu-recentquicklists, and open the log-file "urq.log"
