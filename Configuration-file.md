@@ -1,0 +1,1 @@
+[This page has moved here](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging)
