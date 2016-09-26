@@ -81,3 +81,6 @@ see [askubuntu](http://askubuntu.com/questions/465288/launcher-duplicate-iconles
 
 ##Why does my launcher open under a separate icon
 see [askubuntu](http://askubuntu.com/questions/648434/why-does-my-custom-launcher-open-under-a-separate-icon)
+
+##How does filepinning work, and why may I need it?
+see [here](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning)
