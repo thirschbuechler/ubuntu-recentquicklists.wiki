@@ -1,5 +1,6 @@
 #What's the deal with filepinning?
 The quicklists usually only contain recent files, meaning they can and will expire, unless you pin them.
+
 ![pinned](https://cloud.githubusercontent.com/assets/8376996/18831417/cd5d7efa-83e5-11e6-8396-02043bb3a931.png)
 
 To do that, enter pinning mode
