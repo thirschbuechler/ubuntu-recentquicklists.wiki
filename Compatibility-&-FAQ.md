@@ -32,6 +32,10 @@ Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/th
 
 <a name="ft5">5</a>: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
 
+#Supported Releases of Ubuntu
+Support for this script will only be available for [active LTS releases of Ubuntu](https://wiki.ubuntu.com/Releases).
+
+I'm currently using Ubuntu 16.04 x64 and 14.10 x64, so they are explicitly supported, but anything that runs `Unity` and `python3` should do the trick ;)
 
 #Manual adding
 * get a `.desktop`-file for your application _(i.e. from PlayOnLinux via `makeShortcut`)_
