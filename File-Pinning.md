@@ -16,11 +16,12 @@ Reopen the menu to find it added to the pinning list
 
 ![impfilepinned](https://cloud.githubusercontent.com/assets/8376996/18831415/cd4a6e96-83e5-11e6-9bfe-53a2033a6ba8.png)
 
-Now exit pinning mode by clicking [file pinning] again.
+Now exit pinning mode by clicking [file pinning] once again.
 
 ![impfilepinneddone](https://cloud.githubusercontent.com/assets/8376996/18831416/cd5ae3ca-83e5-11e6-91f8-b2e59ac7ffee.png)
 
 The pinned file will now stay there until you unpin it.
 (If you move or rename it, unpin the dead file and re-pin the new one (after having opened it once so it appears as a recent file)
 
+That being said, files can also be [manually pinned](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher).
 
