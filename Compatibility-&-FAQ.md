@@ -14,6 +14,7 @@ Also, if you'd like them to list (or not list) certain filetypes, change their `
 * Vivaldi browser
 * Atom text editor
 * Foxit pdf Reader<sup>[4](#ft4)</sup> (linux version)
+* Nemo (FileManager, Webupd8 repo)<sup>[6](#ft6)</sup>
 
 Kde4-apps
 * Okular<sup>[5](#ft5)</sup> (pdf)
@@ -31,6 +32,8 @@ Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/th
 <a name="ft4">4</a>: go to `~/.local/share/applications`, find "Foxit.desktop" and proceed to [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#manual-adding). Also see [duplicate iconless icon](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#launcher-duplicate-iconless-icon-grey-with-questionmark)
 
 <a name="ft5">5</a>: make sure it's `okularApplication_pdf.desktop`, not `okular.desktop` (attach the okular-thinghy to the taskbar which opens when you open a pdf-file, which is not necessarily the same as the one in the unity-launcher)
+
+<a name="ft6">6</a>: may lose its own dynamic quicklist (home items + bookmarks): Set [maxentriesperlist=0 for nemo](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher) 
 
 #Supported Releases of Ubuntu
 Support for this script will only be available for [active LTS releases of Ubuntu](https://wiki.ubuntu.com/Releases).
@@ -63,7 +66,7 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see "Manual adding".
 
 #Known Issues
-* Nemo (FileManager, Webupd8 repo): loses its own quicklist (home items + bookmarks) when URQ entries appear, which seems to only happen randomly: Set [maxentriesperlist](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher) option for nemo to 0
+* currently: none
 
 If you want to report an issue because yours isn't listed in the wiki here or give feedback, you may [open a new issue](https://github.com/thirschbuechler/ubuntu-recentquicklists/issues).
 
