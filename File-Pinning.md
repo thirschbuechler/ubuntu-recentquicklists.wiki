@@ -25,3 +25,5 @@ The pinned file will now stay there until you unpin it.
 
 That being said, files can also be [manually pinned via the config-file](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher).
 
+
+If something doesn't work properly, or you're concerned about compatibility, [please read this carefully](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ).
