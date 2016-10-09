@@ -1,7 +1,7 @@
 #Confirmed
 though any file-handling apps should work (which have `.desktop` files in `/usr/share/applications` aka the unity dash apps folder), these are explicitly confirmed.
 Also, if you'd like them to list (or not list) certain filetypes, change their `MimeType` as described in 
-[Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ/_edit#manual-adding) _(this also change the way Ubuntu suggests apps in the "open with" files dialog)_.
+[Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ/_edit#manual-adding) _(this may also change the way Ubuntu suggests apps in the "open with" files-dialog)_.
 
 * Libre Office (Writer<sup>[1](#ft1)</sup>, Calc, Impress)
 * gedit<sup>[2](#ft2)</sup> (standard plain text editor)
@@ -36,7 +36,7 @@ Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/th
 <a name="ft6">6</a>: may lose its own dynamic quicklist (home items + bookmarks): Set [maxentriesperlist=0 for nemo](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher) 
 
 #Supported Releases of Ubuntu
-Support for this script will only be available for [active LTS releases of Ubuntu](https://wiki.ubuntu.com/Releases).
+Support for this script will only be available for [active releases of Ubuntu](https://wiki.ubuntu.com/Releases), if you haven't upgraded please do so.
 
 I'm currently using Ubuntu 16.04 x64 and 14.10 x64, so these are explicitly supported, but anything that runs `Unity` and `python3` should do the trick ;)
 
