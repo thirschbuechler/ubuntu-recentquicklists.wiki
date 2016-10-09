@@ -16,7 +16,7 @@ Please note that broken entries (e.g. `maxage = vanilla`) may prevent the script
 
 ##Settings per Launcher
 * **maxentriesperlist** [integer]: defaults to the general setting if unset
-* **pinnedfiles** [string]: Semicolon-seperated string of files to pin permanently, gets auto-generated via pinning files but can be edited manually (cfg file only gets read at startup though, so restart the script or log off and on again to see changes. Pinning files after having edited this string manually may overwrite it)
+* **pinnedfiles** [string]: Semicolon-seperated string of files to pin permanently, gets auto-generated via [pinning files the GUI-way](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning) but can be edited manually (cfg file only gets read at startup though, so restart the script or log off and on again to see changes if you installed it. Pinning files after having edited this string manually may overwrite it)
 
 #Logging
 The logging-file is named `urq.out` (in same folder as script), logging options are described above.
