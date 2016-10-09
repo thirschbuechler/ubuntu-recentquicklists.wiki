@@ -41,7 +41,7 @@ Support for this script will only be available for [active LTS releases of Ubunt
 I'm currently using Ubuntu 16.04 x64 and 14.10 x64, so these are explicitly supported, but anything that runs `Unity` and `python3` should do the trick ;)
 
 #Manual adding
-Follow these instructions to manually add launchers to the unity taskbar and/or make them quicklist-friendly. How to add files to the recent-quicklist is explained [here via the menu](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning) (aka "file-pinning" aka "lock-to-launcher" and [here for the config-file](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher).
+Follow these instructions to manually add launchers to the unity taskbar and/or make them quicklist-friendly. How to add files to the recent-quicklist is explained [here via the menu](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning) (aka "file-pinning" aka "lock-to-launcher") and [here for the config-file](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher).
 * get a `.desktop`-file for your application _(i.e. from PlayOnLinux via `makeShortcut`)_
 * put it in `/usr/share/applications` and `chmod 644` it _(to match the other file's permissions)_
 * open it via `gedit` or some other text editor
@@ -64,7 +64,7 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 * rightclick-actions like "lock" or "remove" (Unity doesnt' seem to have a builtin function to do that, see  [Unity API](https://wiki.ubuntu.com/Unity/LauncherAPI) [and askubuntu](http://askubuntu.com/questions/824555/submenu-items-in-unity-launcher-dynamic-quicklist)), but the `[file pinning]`-switch seems to be a sufficient workaround ;)
 * recognizing renamed/moved/deleted files right away: see [here](https://bugzilla.gnome.org/show_bug.cgi?id=137278)
 
-This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see "Manual adding".
+This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ/_edit#manual-adding).
 
 #Known Issues
 * currently: none
