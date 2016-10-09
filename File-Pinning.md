@@ -23,5 +23,5 @@ Now exit pinning mode by clicking [file pinning] once again.
 The pinned file will now stay there until you unpin it.
 (If you move or rename it, unpin the dead file and re-pin the new one (after having opened it once so it appears as a recent file)
 
-That being said, files can also be [manually pinned](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher).
+That being said, files can also be [manually pinned via the config-file](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher).
 
