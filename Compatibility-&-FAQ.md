@@ -38,9 +38,10 @@ Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/th
 #Supported Releases of Ubuntu
 Support for this script will only be available for [active LTS releases of Ubuntu](https://wiki.ubuntu.com/Releases).
 
-I'm currently using Ubuntu 16.04 x64 and 14.10 x64, so they are explicitly supported, but anything that runs `Unity` and `python3` should do the trick ;)
+I'm currently using Ubuntu 16.04 x64 and 14.10 x64, so these are explicitly supported, but anything that runs `Unity` and `python3` should do the trick ;)
 
 #Manual adding
+Follow these instructions to manually add launchers to the unity taskbar and/or make them quicklist-friendly. How to add files to the recent-quicklist is explained [here via the menu](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning) (aka "file-pinning" aka "lock-to-launcher" and [here for the config-file](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher).
 * get a `.desktop`-file for your application _(i.e. from PlayOnLinux via `makeShortcut`)_
 * put it in `/usr/share/applications` and `chmod 644` it _(to match the other file's permissions)_
 * open it via `gedit` or some other text editor
@@ -72,16 +73,19 @@ If you want to report an issue because yours isn't listed in the wiki here or gi
 
 
 ##I've locked a app to the launcher (taskbar) but no recent files appear
-steps to try:
-* Have a look at [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#manual-adding)
-* Log off and on again
-* Make sure you have corresponding recent files, ideally open and close something to trigger an update
-* Go to your home-folder, ubuntu-recentquicklists, and open the log-file "urq.log"
-* Try running the script via terminal
+Things to try:
+* have a look at [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#manual-adding)
+* log off and on again
+* make sure you have corresponding recent files, ideally open and close something to trigger an update
+* go to your home-folder, ubuntu-recentquicklists, and open the log-file "urq.log"
+* run the script via terminal
+* increase the [`maxentriesperlist`](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging)-property
+* rename the file, modify the file contents and closing it (to rule out filename-issues)
+* copy the file which doesn't appear in the recent-quicklist to a different location, preferrably another drive or a folder higher up in the hierachy, modify the file contents and closing it (to rule out directory-name-issues)
 
 ##Sometimes notifications don't show up
 ..though enabled in the config file (e.g. [startupsplash, shortnagging](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging)).
-I've encountered this on having a fullscreen flash video (e.g. youtube html5) open on my second monitor: Notification bubbles may not show up at all, or on another monitor as expected.
+I've encountered this on having a fullscreen flash video (e.g. youtube html5) open on my second monitor: Notification bubbles may not show up at all, or on another monitor than expected.
 
 ##Launcher duplicate iconless icon (grey with questionmark)
 see [askubuntu](http://askubuntu.com/questions/465288/launcher-duplicate-iconless-icon)
@@ -90,4 +94,4 @@ see [askubuntu](http://askubuntu.com/questions/465288/launcher-duplicate-iconles
 see [askubuntu](http://askubuntu.com/questions/648434/why-does-my-custom-launcher-open-under-a-separate-icon)
 
 ##How does filepinning work, and why may I need it?
-see [here](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning)
+it's almost an equivalent of windows' `lock to taskbar`-feature, see [here](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning)
