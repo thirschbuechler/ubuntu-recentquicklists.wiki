@@ -38,19 +38,24 @@ Wine-apps (especially via PlayOnLinux, see [Manual adding](https://github.com/th
 #Supported Releases of Ubuntu
 Support for this script will only be available for [active releases of Ubuntu](https://wiki.ubuntu.com/Releases), if you haven't upgraded please do so.
 
+
+The Ubuntu-upgrade process creates duplicate entries of the `.desktop`-files in `/usr/share/applications`, unfortunately (upgrading to 16.04, that is). I'd recommend to backup that folder (i.e. to Desktop) before upgrading, delete the original `/usr/share/applications`<sup>[1](#ft1)</sup> and see if you're missing anything in the new release after installing, which then can be restored from the backup. 
+
+<a name="ft1">1</a>: This will render the Unity Launcher (and taskbar) non-functional, temporarily, so be sure to have the upgrade-prompt at hand, beforehand.
+
 I'm currently using Ubuntu 16.04 x64 and 14.10 x64, so these are explicitly supported, but anything that runs `Unity` and `python3` should do the trick ;)
 
 #Manual adding
 Follow these instructions to manually add launchers to the unity taskbar and/or make them quicklist-friendly. How to add files to the recent-quicklist is explained [here via the menu](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning) (aka "file-pinning" aka "lock-to-launcher") and [here for the config-file](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Configuration-&-Logging#settings-per-launcher).
 * get a `.desktop`-file for your application _(i.e. from PlayOnLinux via `makeShortcut`)_
-* put it in `/usr/share/applications` and `chmod 644` it _(to match the other file's permissions)_
+* put it in `/usr/share/applications` (open as root) and `chmod 644` it _(to match the other file's permissions)_
 * open it via `gedit` or some other text editor
 * make sure it has `Exec` and `MimeType` entries
 * for `MimeType` you may locate a similar app (e.g. EyeofGnome = "Image Viewer", named `eog.desktop` for IrfanView `i_view32.desktop` and transplant (copy) the `MimeType`-Section (or add whatever mimetypes you like) 
 * Now, drag it to the unity launcher (from this folder, NOT FROM DESKTOP)
 * manually (re)start ubuntu-recentquicklists (e.g. start new instance, or logoff/logon again)
 
-Note: `/usr/share/applications` is the Unity-Launcher folder (root permissions for change required), which means: Usually if you open a program through the unity dash, and then "lock it to launcher", it works just fine. Also, if you happen to upgrade Ubuntu instead of making a clean install, the upgrade process creates duplicate entries, unfortunately.
+Note: `/usr/share/applications` is the Unity-Launcher folder (root permissions required because it's the system-wide folder). Also, if you happen to upgrade Ubuntu instead of making a clean install, the upgrade process creates duplicate entries, unfortunately.
 
 To find out the mimetype of any file, you can upload a (dummy) file of the same type (suffix) [here](http://mime.ritey.com/) (e.g. python --> `text/x-python;`).
 # (re)start
@@ -61,7 +66,7 @@ manually (re)start ubuntu-recentquicklists (or kill all python3 programs), or lo
 * manually removing files or excluding directories (possible workaround: Try [this](https://github.com/ssokolow/gtk-recent-scrubber), though be warned I haven't)
 * also see: Github issues-tab
 * automatically detect a change in launchers: Manually re-run script (e.g. launcher added but no recent files show up)
-* rightclick-actions like "lock" or "remove" (Unity doesnt' seem to have a builtin function to do that, see  [Unity API](https://wiki.ubuntu.com/Unity/LauncherAPI) [and askubuntu](http://askubuntu.com/questions/824555/submenu-items-in-unity-launcher-dynamic-quicklist)), but the `[file pinning]`-switch seems to be a sufficient workaround ;)
+* rightclick-actions like "lock" or "remove" (Unity doesnt' seem to have a builtin function to do that, see  [Unity API](https://wiki.ubuntu.com/Unity/LauncherAPI) [and askubuntu](http://askubuntu.com/questions/824555/submenu-items-in-unity-launcher-dynamic-quicklist)), but the `[file pinning]`-[switch](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning) seems to be a sufficient workaround ;)
 * recognizing renamed/moved/deleted files right away: see [here](https://bugzilla.gnome.org/show_bug.cgi?id=137278)
 
 This is non-dependent on whether it's the default application or not, what counts here are the mime-types associated with the .desktop-file, see [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ/_edit#manual-adding).
