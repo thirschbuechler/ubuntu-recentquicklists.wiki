@@ -1,6 +1,6 @@
 Required: python3, git, Ubuntu (incl. Unity, so at least Ubuntu 10.10 or something)
 
-(i.e. `sudo apt-get install git python3`)
+(i.e. `sudo apt-get install git python3 python3-gobject`)
 
 For a more user-friendly installation approach, please visit [Instructables](http://www.instructables.com/id/Ubuntu-Recent-Files-Quicklists-Like-on-Windows-in-/) or [Webupd8](http://www.webupd8.org/2016/08/add-recently-accessed-files-as.html).
 
