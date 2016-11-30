@@ -77,6 +77,7 @@ This is non-dependent on whether it's the default application or not, what count
 If you want to report an issue because yours isn't listed in the wiki here or give feedback, you may [open a new issue](https://github.com/thirschbuechler/ubuntu-recentquicklists/issues).
 
 
+#FAQ
 ##I've locked a app to the launcher (taskbar) but no recent files appear
 Things to try:
 * have a look at [Manual adding](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/Compatibility-&-FAQ#manual-adding)
@@ -94,9 +95,12 @@ I've encountered this on having a fullscreen flash video (e.g. youtube html5) op
 
 ##Launcher duplicate iconless icon (grey with questionmark)
 see [askubuntu](http://askubuntu.com/questions/465288/launcher-duplicate-iconless-icon)
-
+<sup>[1](#ft1)</sup>
 ##Why does my launcher open under a separate icon
 see [askubuntu](http://askubuntu.com/questions/648434/why-does-my-custom-launcher-open-under-a-separate-icon)
+<sup>[1](#ft1)</sup>
 
-##How does filepinning work, and why may I need it?
-it's almost an equivalent of windows' `lock to taskbar`-feature, see [here](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning)
+<a name="ft1">1</a>: currently only `.desktop`-files from `/usr/share/applications` are supported
+##What is filepinning?
+kind-of the same as windows' `lock to taskbar`-feature, see [here](https://github.com/thirschbuechler/ubuntu-recentquicklists/wiki/File-Pinning)
+
