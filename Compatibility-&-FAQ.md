@@ -53,7 +53,7 @@ Follow these instructions to manually add launchers to the unity taskbar and/or 
 * make sure it has `Exec` and `MimeType` entries
 * for `MimeType` you may locate a similar app (e.g. EyeofGnome = "Image Viewer", named `eog.desktop` for IrfanView `i_view32.desktop` and transplant (copy) the `MimeType`-Section (or add whatever mimetypes you like) 
 * Now, drag it to the unity launcher (from this folder, NOT FROM DESKTOP)
-* manually (re)start ubuntu-recentquicklists (e.g. start new instance, or logoff/logon again)
+* logoff/logon (unity needs to reload the `.desktop`-files) and if you didn't opt in to start URQ automatically start that as well
 
 Note: `/usr/share/applications` is the Unity-Launcher folder (root permissions required because it's the system-wide folder). Also, if you happen to upgrade Ubuntu instead of making a clean install, the upgrade process creates duplicate entries, unfortunately.
 
