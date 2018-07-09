@@ -1,6 +1,9 @@
-Required: python3, git, Ubuntu (incl. Unity, so at least Ubuntu 10.10 or something)
+Required: python3, git (i.e. `sudo apt-get install git python3 python3-gi`),  Ubuntu Unity, so between about 10.10 and 17.04.
+For 17.10 and above: 
+[https://github.com/Maestroschan/quicklists-gnome-shell-extension](https://github.com/Maestroschan/quicklists-gnome-shell-extension))
 
-(i.e. `sudo apt-get install git python3 python3-gi`)
+
+
 
 For a more user-friendly installation approach, please visit [Instructables](http://www.instructables.com/id/Ubuntu-Recent-Files-Quicklists-Like-on-Windows-in-/) or [Webupd8](http://www.webupd8.org/2016/08/add-recently-accessed-files-as.html).
 
